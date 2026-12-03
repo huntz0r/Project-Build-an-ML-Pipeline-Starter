@@ -181,5 +181,5 @@ Please, make sure all steps are using **the same** python version and that you h
 [License](LICENSE.txt)
 
 ## Project links
-Weights & Biases: https://forge.coreweave.com/wandb/hclarke-western-governors-university/nyc_airbnb
+Weights & Biases: https://forge.coreweave.com/wandb/hclarke-western-governors-university/nyc_airbnb <br>
 GitHub repository: https://github.com/huntz0r/Project-Build-an-ML-Pipeline-Starter.git
